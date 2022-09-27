@@ -1,5 +1,5 @@
 # Database Schema
-![Intent - Database Schema](https://dbdiagram.io/d/633223c27b3d2034ffbfae20)
+![Intent - Database Schema](https://github.com/coucode/intent/blob/main/assets/database_schema.png)
 
 # Backend Routes
 
