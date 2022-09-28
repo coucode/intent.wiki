@@ -1,6 +1,6 @@
 # Wireframes
 ## Styling Choices
-* Font-family: 'Nunito Sans', sans-serif;
+* Font-family: 'Open Sans', sans-serif;
 * Main Font Color: #3FB7CD
 * Buttons: 
   * Log In/Sign Up: #000000
