@@ -20,7 +20,7 @@
 ## Categories
 | **Method** | **Route**         | **Description**                                                   |
 |------------|-------------------|-------------------------------------------------------------------|
-|     GET    | /api/categories/  | Returns all of the categories associated with the logged in user  |
+|     GET    | /api/category/all | Returns all of the categories associated with the logged in user  |
 |     GET    | /api/category/:id | Returns the information for a specific category                   |
 |    POST    | /api/category/new | Creates a new category                                            |
 |     PUT    | /api/category/:id | Updates an existing category                                      |
